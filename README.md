@@ -43,6 +43,8 @@ Meu objetivo é evoluir tecnicamente por meio de projetos práticos, ampliar meu
 
 ## 📫 Contato
 
-**LinkedIn:** (https://www.linkedin.com/in/willamis-padilha-ferreira-69366623a/)
+LinkedIn: (https://www.linkedin.com/in/willamis-padilha-ferreira-69366623a/)
 
-**Projetos:** Em desenvolvimento
+GitHub: (https://github.com/Willamispadilha/willamispadilha)
+
+Projetos: Em desenvolvimento
